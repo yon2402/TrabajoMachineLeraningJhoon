@@ -1,0 +1,11 @@
+# Taller de Machine Learning con Python
+# Docente: Javier Ochoa | 30 de abril de 2026
+# ─────────────────────────────────────────────
+# Instalar dependencias con:
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+numpy>=1.24.0
